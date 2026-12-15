@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#17130f"/>
+<text x="40" y="52" font-family="Georgia,serif" font-size="26" fill="#e8dcc0">ARA 636 · Ponte de Voz — a ligação em números</text>
+<text x="40" y="80" font-family="Georgia,serif" font-size="15" fill="#b8a888">Marina Duarte (Padaria Trigo Real) · 2026-12-15 · sentimento positivo (+4)</text>
+<text x="40" y="124" font-family="Georgia,serif" font-size="16" fill="#e8dcc0">Tópicos da conversa</text>
+<rect x="40" y="140" width="420" height="20" rx="4" fill="#c9a227"/>
+<text x="52" y="155" font-family="Georgia,serif" font-size="14" fill="#17130f">contrato</text>
+<rect x="40" y="174" width="374" height="20" rx="4" fill="#c9a227"/>
+<text x="52" y="189" font-family="Georgia,serif" font-size="14" fill="#17130f">prazo e entrega</text>
+<rect x="40" y="208" width="328" height="20" rx="4" fill="#c9a227"/>
+<text x="52" y="223" font-family="Georgia,serif" font-size="14" fill="#17130f">preço e proposta</text>
+<rect x="40" y="242" width="282" height="20" rx="4" fill="#c9a227"/>
+<text x="52" y="257" font-family="Georgia,serif" font-size="14" fill="#17130f">agendamento</text>
+<rect x="40" y="276" width="236" height="20" rx="4" fill="#c9a227"/>
+<text x="52" y="291" font-family="Georgia,serif" font-size="14" fill="#17130f">pagamento</text>
+<rect x="40" y="310" width="190" height="20" rx="4" fill="#c9a227"/>
+<text x="52" y="325" font-family="Georgia,serif" font-size="14" fill="#17130f">suporte e problema</text>
+<text x="40" y="374" font-family="Georgia,serif" font-size="16" fill="#e8dcc0">Sentimento do contato (léxico): 6 positivos · 2 negativos</text>
+<rect x="40" y="392" width="300" height="16" fill="#7a2e22"/>
+<rect x="340" y="392" width="140" height="16" fill="#8a7a5c"/>
+<rect x="480" y="392" width="300" height="16" fill="#3e6b3a"/>
+<polygon points="558,384 551,370 565,370" fill="#e8dcc0"/>
+<text x="40" y="444" font-family="Georgia,serif" font-size="15" fill="#b8a888">8 falas · Marina: 69 palavras · Você: 59 palavras</text>
+<text x="40" y="470" font-family="Georgia,serif" font-size="15" fill="#b8a888">3 compromissos · 2 itens de ação · follow-up 2026-12-16</text>
+</svg>
