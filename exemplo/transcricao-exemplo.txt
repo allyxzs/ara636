@@ -1,0 +1,16 @@
+Contato: Marina Duarte
+Empresa: Padaria Trigo Real
+Telefone: +55 11 98765-4321
+Data: 2026-12-15
+Canal: telefone
+Email: marina@trigoreal.exemplo
+Duracao_seg: 754
+Consentimento: sim
+[00:00] Você: Bom dia, Marina. Posso gravar a ligação para registrar no CRM?
+[00:08] Marina: Bom dia! Pode sim, obrigada pelo retorno rápido. A proposta nova ficou ótima para a padaria.
+[00:40] Marina: Só fiquei preocupada com o prazo de entrega do forno, porque o atraso da semana passada nos deixou sem pão no sábado.
+[01:15] Você: Entendo. Eu confirmo a entrega até sexta e vou enviar o contrato revisado amanhã, com o desconto combinado.
+[02:00] Marina: Perfeito. Por favor, me manda também o boleto da primeira parcela quando enviar o contrato.
+[02:30] Você: Combinado. Vou agendar a visita de instalação para o dia 22 e te ligo em 2 dias para confirmar o horário.
+[03:30] Marina: Excelente, estou satisfeita com o atendimento. Pode deixar que eu assino o contrato assim que chegar.
+[04:20] Você: Obrigado pela confiança, Marina. Qualquer problema, me liga direto.
