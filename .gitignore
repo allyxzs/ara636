@@ -1,0 +1,4 @@
+bin/.ara636-bin
+__pycache__/
+*.pyc
+.DS_Store
